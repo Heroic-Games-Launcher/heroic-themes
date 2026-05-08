@@ -1,0 +1,40 @@
+body.monochrome {
+  --background: #111111;
+  --background-darker: #0a0a0a;
+  --background-secondary: #1a1a1a;
+  --background-lighter: #1f1f1f;
+  --accent: #ffffff;
+  --accent-overlay: var(--accent);
+
+  --navbar-background: var(--background);
+  --body-background: var(--background-darker);
+  --current-background: var(--body-background);
+  --text-default: #e8e8e8;
+  --text-secondary: var(--text-default);
+  --text-tertiary: var(--background);
+  --navbar-accent: #808080;
+  --navbar-active: var(--accent);
+  --navbar-active-background: #1a1a1a;
+  --success: #a6e3a1;
+  --success-hover: #b8f0b3;
+  --input-background: var(--background);
+  --modal-background: var(--body-background);
+  --modal-border: var(--body-background);
+  --primary: #f38ba8;
+  --primary-hover: #f5a3bb;
+  --danger: #f38ba8;
+  --danger-hover: #f5a3bb;
+  --anticheat-denied: var(--danger);
+  --anticheat-broken: #f9e2af;
+  --anticheat-running: var(--text-default);
+  --anticheat-supported: #a6e3a1;
+  --anticheat-planned: #c0c0c0;
+  --text-title: var(--text-default);
+  --icons-background: var(--background-lighter);
+  --action-icon: var(--navbar-accent);
+  --action-icon-hover: var(--text-default);
+  --action-icon-active: var(--accent);
+  --icon-disabled: #2a2a2a;
+  --cancel-button: #f9e2af;
+  --neutral-06: var(--text-default);
+}
